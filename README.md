@@ -13,8 +13,9 @@ A Verilog HDL project that demonstrates parity generation/checking and a combina
 
 - **AMD/Xilinx Vivado 2025.2** (project and simulator)
 - **Verilog HDL**
-- Vivado project: [`project_1.xpr`](project_1.xpr)
-- The project file targets the **`xc7a12ticsg325-1L`** part; change the target in Vivado if your device differs.
+- Target FPGA: **RealDigital Boolean Board (Spartan-7 XC7S50)**
+- Vivado target part: **`xc7s50csga324-1`**
+- Vivado project: [`project_1.xpr`](project_1.xpr) (the checked-in project file may need its part and source-set settings refreshed to match the latest board implementation).
 
 ## Design overview
 
